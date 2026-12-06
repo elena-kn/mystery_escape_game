@@ -27,6 +27,7 @@ def play_room():
         print("1. Check the door")
         print("2. Look under the table")
         print("3. Look at the window")
+        print("4. Look at a short gude")
 
         choice = input("Choose 1, 2, or 4: ")
 
