@@ -1,5 +1,6 @@
 
 def show_intro():
+    print("========== ~~~~~ ==========")
     print("--Hello welcome to my game--")
     print("==============================")
     print("     MYSTERY ESCAPE GAME")
