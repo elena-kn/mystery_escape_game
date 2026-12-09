@@ -23,15 +23,14 @@ Mystery Escape Game is a text-based adventure game where players solve puzzles, 
 
 1. Clone the repository.
 2. Open the project folder.
-3. Run the following command:
+3. run the code python main.py
+4. Run the following command:
 ```bash
 python main.py
 ```
 
 ##  Screenshots
 ![image game](imags\imags1.png)
-
-
 
 
 ## Contributors
