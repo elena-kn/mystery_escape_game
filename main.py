@@ -25,11 +25,13 @@ def play_room():
         print()
         print("What do you want to do?")
         print("1. Check the door")
-        print("2. Look under the table")
-        print("3. Look at the window")
-        print("4. Look at a short gude")
+        print("2. Seeing a bags")
+        print("3. Seeing hygiene products")
+        print("4. Look at the table")
+        print("5. Looking at household items")
+        print("6. Seeing winter clothes")
 
-        choice = input("Choose 1, 2, or 4: ")
+        choice = input("Choose 1, 2, or 6: ")
 
         if choice == "1":
             if has_key:
@@ -57,12 +59,19 @@ def play_room():
         elif choice == "4":
             user_guide()
             print("what's your guide")
+        elif choice == "5":
+                print()
+                print("what's your things")
+        elif choice == "6":
+                print()
+                print("what's your clothes")
             
 
         else:
             print()
             print("Game over!")
             return
+
 
 
 def main():
