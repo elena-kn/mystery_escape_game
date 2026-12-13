@@ -18,6 +18,8 @@ Mystery Escape Game is a text-based adventure game where players solve puzzles, 
 - load saved game
 - admin mode
 - set game priority
+- More items to choose from
+- And more choices
   
 ##  How to Run
 
@@ -29,7 +31,7 @@ python main.py
 ```
 
 ##  Screenshots
-![image game](imags\imags1.png)
+![image game](imags/img2.png)
 
 
 
